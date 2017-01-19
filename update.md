@@ -1,5 +1,5 @@
 ```
-+ [UQuery, ... ]
+! [UQuery, ... ]
 ```
 ```
 UQuery = QueryName [QueryArgs] [ '{' QueryField, ... '}' ]
